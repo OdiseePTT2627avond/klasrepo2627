@@ -40,5 +40,18 @@ namespace BakkerijLimited.Tests.DAO
             Assert.That(opgehaald, Is.Not.Null);
             Assert.That(opgehaald!.Naam, Is.EqualTo(naam));
         }
+
+        [Test]
+        public void KanKlantAanmakenEnOphalenPerNaam()
+        {
+            var naam = "Test_" + System.Guid.NewGuid();
+            var klant = _bakkerij.RegistreerNieuweKlant(naam);
+
+            Assert.That(klant.KlantId, Is.GreaterThan(0));
+
+            var opgehaald = _bakkerij.ZoekEnSelecteerKlant(klant.Naam);
+            Assert.That(opgehaald, Is.Not.Null);
+            Assert.That(opgehaald!.Naam, Is.EqualTo(naam));
+        }
     }
 }
