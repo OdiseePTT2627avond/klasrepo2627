@@ -4,6 +4,7 @@ Er is enkel een achterstevoren algoritme geïmplementeerd voor demonstratiedoele
 
 ## Opgave
 * Implementeer een ander algoritme naar keuze. Bijvoorbeeld ROT13, vervangen van elke letter door een cijfer, ...
+* Uiteraard gebruik je TDD.
 * Gebruik interfaces om de code abstract te houden en gemakkelijk uit te breiden met nieuwe algoritmes.
 * Enkel in RadioButton_Checked mag je code toevoegen om te switchen tussen de algoritmes. Enkel daar mag je code gebruiken die kennis heeft van de verschillende algoritmes.
 
